@@ -1,0 +1,18 @@
+G04 Industrial 4-20mA AFE & RS-485 Modbus Sensor Node - Profile,NP*
+%TF.GenerationSoftware,KiCad,Pcbnew,8.0.4*%
+%TF.CreationDate,2026-11-18T14:20:00+02:00*%
+%TF.ProjectId,rs485_4_20ma_node,5861696d-616e-4d75-9e6c-61416c693236,1.0*%
+%TF.SameCoordinates,Original*%
+%TF.FileFunction,Profile,NP*%
+%FSLAX46Y46*%
+%MOMM*%
+G01*
+%ADD10C,0.050000*%
+%LPD*%
+D10*
+X0Y0D02*
+X78000000Y0D01*
+X78000000Y56000000D01*
+X0Y56000000D01*
+X0Y0D01*
+M02*

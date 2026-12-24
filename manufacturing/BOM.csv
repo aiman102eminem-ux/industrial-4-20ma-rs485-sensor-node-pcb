@@ -1,0 +1,13 @@
+Designator,Quantity,Value,Footprint,Manufacturer_MPN,LCSC_Part,Description,Local_Sourcing_Substitute
+J_LOOP,1,4_20MA_IN,TerminalBlock_1x02_P5.08mm,"MKDS-1,5/2-5,08",C8465,4-20mA Transmitter Field Input,2P 5.08mm Terminal
+R_SHUNT,1,150R_0.1%,Axial_DIN0207_P7.62mm,MFP-25BRD52-150R,C107381,Precision 0.1% 25ppm Current Sense,150R 0.1% Metal Film
+R_LPF,1,1k,Axial_DIN0207_P7.62mm,CFR-25JB-52-1K,C17513,RC Anti-Aliasing Filter Resistor,1k 1% THT
+C_LPF,1,100nF,C_Disc_P5.08mm,C0805C104K5RACTU,C49678,1.6kHz Anti-Aliasing Filter Cap,100nF X7R
+D_CLAMP,1,BZX55C3V3,DO-35_P7.62mm,1N4728A,C85110,3.3V ADC Over-Voltage Clamp,3.3V Zener
+U_AFE,1,LM358N,DIP-8_W7.62mm,LM358P,C7951,Unity-Gain Rail-to-GND Buffer Op-Amp,LM358 DIP-8
+J_RS485,1,RS485_A_B_GND,TerminalBlock_1x03_P5.08mm,"MKDS-1,5/3-5,08",C8466,Differential RS-485 Field Bus,3P 5.08mm Terminal
+"D_TVS_A, D_TVS_B",2,SMBJ15CA,DO-41_P7.62mm,SMBJ15CA,C113450,Bidirectional RS-485 Bus Surge TVS,SMBJ15CA / P6KE15CA
+R_TERM,1,120R,Axial_DIN0207_P7.62mm,CFR-25JB-52-120R,C25079,RS-485 Differential Line Termination,120R 1/4W
+JP_TERM,1,TERM_EN,PinHeader_1x02_P2.54mm,PinHeader_1x02,C492401,Termination Enable Jumper,2P 2.54mm Jumper
+U_485,1,MAX485CPA,DIP-8_W7.62mm,MAX485EPA+,C19738,Half-Duplex RS-485 Transceiver,MAX485 DIP-8
+J_MCU,1,MCU_PORT_6P,PinHeader_1x06_P2.54mm,PinHeader_1x06,C124378,MCU ADC & UART Interface,1x6 2.54mm Header

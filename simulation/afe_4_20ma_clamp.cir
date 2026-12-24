@@ -1,0 +1,18 @@
+* 4-20mA Current-Loop Shunt Linearity, 3.3V Fault Clamping & 50Hz Noise Filtering
+Iloop 0 loop_in PWL(0 0m  2m 4m  10m 12m  18m 20m  24m 30m)
+Ihum  0 loop_in SIN(0 0.8m 500)
+
+Rshunt loop_in 0 150.0
+Rlpf   loop_in filt 1.0k
+Clpf   filt 0 4.7u
+Dclamp 0 filt DZ3V3
+Ebuf   adc_out 0 filt 0 1.0
+
+.model DZ3V3 D(IS=2n RS=0.8 BV=3.30 IBV=5m)
+
+.control
+tran 50u 24m
+wrdata simulation/.ngspice_wrdata.tmp v(loop_in) v(adc_out)
+quit
+.endc
+.end
